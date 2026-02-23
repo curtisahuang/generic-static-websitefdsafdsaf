@@ -19,3 +19,7 @@ Pages bloom in light
 Hot dog on the grill
 Mustard suns and buns embrace
 Summer in one bite
+
+## Joke
+
+Why did the static site break up with the server? It needed more space — no strings attached.
