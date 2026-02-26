@@ -19,3 +19,7 @@ Pages bloom in light
 Hot dog on the grill
 Mustard suns and buns embrace
 Summer in one bite
+
+## Joke
+
+Why do programmers prefer dark mode? Because light attracts bugs.
